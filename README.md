@@ -4,13 +4,16 @@
 
 ## Mes projets
 
-[Fiches détaillées](https://github.com/rafioumoudjibou/development-economics-portfolio) · [Dictionnaire des variables](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Donnees_et_variables.md) · [Scripts R](https://github.com/rafioumoudjibou/development-economics-portfolio/tree/main/code)
+[En savoir plus sur les projets](https://github.com/rafioumoudjibou/development-economics-portfolio)
 
 <table>
   <tr>
     <th>Enseignement</th>
     <th>Travail et démarche</th>
     <th>Documents</th>
+  </tr>
+  <tr>
+    <th colspan="3" align="left">Économie appliquée et politiques publiques</th>
   </tr>
   <tr>
     <td><strong>Évaluation de la pauvreté</strong></td>
@@ -35,6 +38,9 @@
     <td><strong>Économie de la famille</strong></td>
     <td><strong><a href="https://github.com/rafioumoudjibou/development-economics-portfolio#économie-de-la-famille-et-pauvreté-au-nigeria">Économie de la famille au Nigeria</a></strong><br>Comparaison de trois mesures du niveau de vie selon la composition des ménages.</td>
     <td><a href="https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Economie_familiale_et_pauvrete_Nigeria_2010_2019.pdf">Rapport PDF</a></td>
+  </tr>
+  <tr>
+    <th colspan="3" align="left">Population et sociétés</th>
   </tr>
   <tr>
     <td><strong>Démographie</strong></td>
