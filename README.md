@@ -4,15 +4,51 @@
 
 ## Mes projets
 
-| Enseignement | Travail et démarche | Documents |
-| --- | --- | --- |
-| **Évaluation de la pauvreté** | **[Pauvreté monétaire au Nigeria](https://github.com/rafioumoudjibou/development-economics-portfolio#pauvreté-monétaire-au-nigeria).** Analyse de quatre vagues d’enquête sous R pour mesurer la pauvreté et comparer les régions et les milieux de résidence. | [Rapport](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Pauvrete_monetaire_Nigeria_2010_2019.pdf) · [Script R](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/code/Pauvrete_Nigeria_Script_Original.R) |
-| **Économétrie de la croissance** | **[Croissance économique et pays voisins](https://github.com/rafioumoudjibou/development-economics-portfolio#croissance-économique-et-pays-voisins).** Construction d’un indicateur de croissance des voisins à partir des données WDI et CEPII, puis estimations sur 131 pays sous EViews. | [Rapport](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Croissance_economique_et_pays_voisins_1995_2024.pdf) · [Base EViews annotée](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Base_EViews_Croissance_pays_voisins_1995_2024.xlsx) |
-| **Économétrie de la croissance** | **[Fragmentation ethnolinguistique et croissance](https://github.com/rafioumoudjibou/development-economics-portfolio#fragmentation-ethnolinguistique-et-croissance-économique).** Étude personnelle sur le rôle de l’efficacité gouvernementale, avec des estimations sous EViews sur 120 pays. | [Rapport](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Fragmentation_ethnolinguistique_et_croissance_2000_2023.pdf) · [Base EViews annotée](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Base_EViews_Fragmentation_2000_2023.xlsx) |
-| **Conjoncture et prévision macroéconomiques** | **[Conjoncture française et investissement public](https://github.com/rafioumoudjibou/development-economics-portfolio#conjoncture-française-et-simulation-dun-choc-dinvestissement-public).** Diagnostic de l’économie française en 2024 et simulation d’une hausse de l’investissement public en économie ouverte. | [Rapport](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Simulation_macroeconomique_France_2024.pdf) |
-| **Économie de la famille** | **[Économie de la famille au Nigeria](https://github.com/rafioumoudjibou/development-economics-portfolio#économie-de-la-famille-et-pauvreté-au-nigeria).** Comparaison de trois manières de mesurer le niveau de vie selon la taille et la composition des ménages. | [Rapport](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Economie_familiale_et_pauvrete_Nigeria_2010_2019.pdf) |
-| **Démographie** | **[Transition démographique du Kenya](https://github.com/rafioumoudjibou/development-economics-portfolio#transition-démographique-du-kenya).** Analyse de la fécondité et de la mortalité à partir des enquêtes démographiques et de santé et des projections des Nations unies. | [Rapport](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Dynamique_demographique_Kenya_1950_2100.pdf) |
-| **Sociologie** | **[Inégalités au Sénégal et en Côte d’Ivoire](https://github.com/rafioumoudjibou/development-economics-portfolio#inégalités-sociales-au-sénégal-et-en-côte-divoire).** Comparaison de l’emploi, de l’éducation et de l’accès aux services publics. | [Rapport](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Inegalites_sociales_Senegal_Cote_Ivoire.pdf) |
-| **Ethnologie** | **[Pouvoir et rapports de genre chez les Baruya](https://github.com/rafioumoudjibou/development-economics-portfolio#pouvoir-et-rapports-de-genre-chez-les-baruya).** Fiche de lecture de *La production des Grands hommes*, de Maurice Godelier. | [Fiche de lecture](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Ethnologie_Godelier_La_production_des_grands_hommes.pdf) |
+[Fiches détaillées](https://github.com/rafioumoudjibou/development-economics-portfolio) · [Dictionnaire des variables](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Donnees_et_variables.md) · [Scripts R](https://github.com/rafioumoudjibou/development-economics-portfolio/tree/main/code)
 
-[Toutes les fiches détaillées](https://github.com/rafioumoudjibou/development-economics-portfolio) · [Données et dictionnaire des variables](https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Donnees_et_variables.md) · [Scripts R](https://github.com/rafioumoudjibou/development-economics-portfolio/tree/main/code)
+<table>
+  <tr>
+    <th>Enseignement</th>
+    <th>Travail et démarche</th>
+    <th>Documents</th>
+  </tr>
+  <tr>
+    <td><strong>Évaluation de la pauvreté</strong></td>
+    <td><strong><a href="https://github.com/rafioumoudjibou/development-economics-portfolio#pauvreté-monétaire-au-nigeria">Pauvreté monétaire au Nigeria</a></strong><br>Mesure et comparaison de la pauvreté sur quatre vagues d’enquête sous R.</td>
+    <td><a href="https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Pauvrete_monetaire_Nigeria_2010_2019.pdf">Rapport PDF</a> · <a href="https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/code/Pauvrete_Nigeria_Script_Original.R">Code R (.R)</a></td>
+  </tr>
+  <tr>
+    <td rowspan="2"><strong>Économétrie de la croissance</strong></td>
+    <td><strong><a href="https://github.com/rafioumoudjibou/development-economics-portfolio#croissance-économique-et-pays-voisins">Croissance économique et pays voisins</a></strong><br>Indicateur de croissance des pays voisins et estimations sous EViews sur 131 pays.</td>
+    <td><a href="https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Croissance_economique_et_pays_voisins_1995_2024.pdf">Rapport PDF</a> · <a href="https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Base_EViews_Croissance_pays_voisins_1995_2024.xlsx">Base EViews (.xlsx)</a></td>
+  </tr>
+  <tr>
+    <td><strong><a href="https://github.com/rafioumoudjibou/development-economics-portfolio#fragmentation-ethnolinguistique-et-croissance-économique">Fragmentation ethnolinguistique et croissance</a></strong><br>Étude personnelle sur l’efficacité gouvernementale, estimée sous EViews sur 120 pays.</td>
+    <td><a href="https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Fragmentation_ethnolinguistique_et_croissance_2000_2023.pdf">Rapport PDF</a> · <a href="https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Base_EViews_Fragmentation_2000_2023.xlsx">Base EViews (.xlsx)</a></td>
+  </tr>
+  <tr>
+    <td><strong>Conjoncture et prévision macroéconomiques</strong></td>
+    <td><strong><a href="https://github.com/rafioumoudjibou/development-economics-portfolio#conjoncture-française-et-simulation-dun-choc-dinvestissement-public">Conjoncture française et investissement public</a></strong><br>Diagnostic de la France en 2024 et simulation d’une hausse de l’investissement public.</td>
+    <td><a href="https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Simulation_macroeconomique_France_2024.pdf">Rapport PDF</a></td>
+  </tr>
+  <tr>
+    <td><strong>Économie de la famille</strong></td>
+    <td><strong><a href="https://github.com/rafioumoudjibou/development-economics-portfolio#économie-de-la-famille-et-pauvreté-au-nigeria">Économie de la famille au Nigeria</a></strong><br>Comparaison de trois mesures du niveau de vie selon la composition des ménages.</td>
+    <td><a href="https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Economie_familiale_et_pauvrete_Nigeria_2010_2019.pdf">Rapport PDF</a></td>
+  </tr>
+  <tr>
+    <td><strong>Démographie</strong></td>
+    <td><strong><a href="https://github.com/rafioumoudjibou/development-economics-portfolio#transition-démographique-du-kenya">Transition démographique du Kenya</a></strong><br>Analyse de la fécondité et de la mortalité à partir des enquêtes et des projections de l’ONU.</td>
+    <td><a href="https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Dynamique_demographique_Kenya_1950_2100.pdf">Rapport PDF</a></td>
+  </tr>
+  <tr>
+    <td><strong>Sociologie</strong></td>
+    <td><strong><a href="https://github.com/rafioumoudjibou/development-economics-portfolio#inégalités-sociales-au-sénégal-et-en-côte-divoire">Inégalités au Sénégal et en Côte d’Ivoire</a></strong><br>Comparaison de l’emploi, de l’éducation et de l’accès aux services publics.</td>
+    <td><a href="https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Inegalites_sociales_Senegal_Cote_Ivoire.pdf">Rapport PDF</a></td>
+  </tr>
+  <tr>
+    <td><strong>Ethnologie</strong></td>
+    <td><strong><a href="https://github.com/rafioumoudjibou/development-economics-portfolio#pouvoir-et-rapports-de-genre-chez-les-baruya">Pouvoir et rapports de genre chez les Baruya</a></strong><br>Fiche de lecture de <em>La production des Grands hommes</em> de Maurice Godelier.</td>
+    <td><a href="https://github.com/rafioumoudjibou/development-economics-portfolio/blob/main/Ethnologie_Godelier_La_production_des_grands_hommes.pdf">Fiche de lecture</a></td>
+  </tr>
+</table>
